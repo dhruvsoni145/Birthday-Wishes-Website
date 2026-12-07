@@ -1,0 +1,128 @@
+import { MovieScene } from "@/types/content";
+
+/**
+ * 8 scenes × 10 seconds = 80 seconds (01:20 total runtime).
+ * Ordered sequentially from Prologue through Chapters I–VI to Epilogue.
+ */
+export const MOVIE_SCENES: MovieScene[] = [
+  {
+    id: "scene-01",
+    chapter: "Prologue · 09 December",
+    caption: "A thousand little moments.",
+    subcaption: "Blue skies, warm sunshine, and the smile that brightens my whole world.",
+    durationSec: 10,
+    kenBurns: "zoom-in",
+    photo: {
+      src: "/images/movie/scene-01.png",
+      alt: "Couple smiling together under sunny rooftop sky",
+      slotLabel: "Scene 01 · public/images/movie/scene-01.png",
+      aspectRatio: "landscape",
+      objectPosition: "50% 25%",
+    },
+  },
+  {
+    id: "scene-02",
+    chapter: "Chapter I · Sunlit Days",
+    caption: "Even simple afternoons turn unforgettable beside you.",
+    subcaption: "Laughter under golden leaves, holding onto you without a care in the world.",
+    durationSec: 10,
+    kenBurns: "pan-right",
+    photo: {
+      src: "/images/movie/scene-02.jpg",
+      alt: "Couple laughing together beside a sunlit tree",
+      slotLabel: "Scene 02 · public/images/movie/scene-02.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 22%",
+    },
+  },
+  {
+    id: "scene-03",
+    chapter: "Chapter II · Sacred Blessings",
+    caption: "Praying quietly for every step ahead of us.",
+    subcaption: "Grateful for where we stand today, and hopeful for every tomorrow together.",
+    durationSec: 10,
+    kenBurns: "zoom-out",
+    photo: {
+      src: "/images/movie/scene-03.jpg",
+      alt: "Couple smiling together in front of a flower-adorned temple",
+      slotLabel: "Scene 03 · public/images/movie/scene-03.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 35%",
+    },
+  },
+  {
+    id: "scene-04",
+    chapter: "Chapter III · Festive Nights",
+    caption: "Bright colours, music in the air, and my favourite hand in mine.",
+    subcaption: "Every celebration shines a little brighter when we share it.",
+    durationSec: 10,
+    kenBurns: "pan-left",
+    photo: {
+      src: "/images/movie/scene-04.jpg",
+      alt: "Couple dressed in traditional festive attire at night",
+      slotLabel: "Scene 04 · public/images/movie/scene-04.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 28%",
+    },
+  },
+  {
+    id: "scene-05",
+    chapter: "Chapter IV · Quiet Smiles",
+    caption: "In a noisy world, being close to you feels effortless.",
+    subcaption: "Just two smiles, green leaves, and all the peace in the world.",
+    durationSec: 10,
+    kenBurns: "zoom-in",
+    photo: {
+      src: "/images/movie/scene-05.jpg",
+      alt: "Close-up of couple smiling gently together in front of green foliage",
+      slotLabel: "Scene 05 · public/images/movie/scene-05.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 24%",
+    },
+  },
+  {
+    id: "scene-06",
+    chapter: "Chapter V · Playful Moments",
+    caption: "You don't even have to say a word—one glance says everything.",
+    subcaption: "Still catching myself smiling every single time you look at me like that.",
+    durationSec: 10,
+    kenBurns: "pan-right",
+    photo: {
+      src: "/images/movie/scene-06.jpg",
+      alt: "Couple looking warmly at each other",
+      slotLabel: "Scene 06 · public/images/movie/scene-06.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 22%",
+    },
+  },
+  {
+    id: "scene-07",
+    chapter: "Chapter VI · Everyday Together",
+    caption: "Even ordinary weekend walks become my favourite memories.",
+    subcaption: "Because anywhere we go together turns into our little world.",
+    durationSec: 10,
+    kenBurns: "zoom-out",
+    photo: {
+      src: "/images/movie/scene-07.jpg",
+      alt: "Couple smiling casually together indoors",
+      slotLabel: "Scene 07 · public/images/movie/scene-07.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 26%",
+    },
+  },
+  {
+    id: "scene-08",
+    chapter: "Epilogue · Happy Birthday, Kashish ♡",
+    caption: "Today, 09 December, we celebrate everything you are.",
+    subcaption: "Radiant, kind, and endlessly loved—forever & always, Jay Soni ♡",
+    durationSec: 10,
+    kenBurns: "zoom-in",
+    photo: {
+      src: "/images/movie/scene-08.jpg",
+      alt: "Kashish smiling radiantly under festive lights",
+      slotLabel: "Scene 08 · public/images/movie/scene-08.jpg",
+      aspectRatio: "portrait",
+      objectPosition: "50% 22%",
+    },
+  },
+];

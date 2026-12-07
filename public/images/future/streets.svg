@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="esky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE5"/>
+      <stop offset="100%" stop-color="#EBCBC6"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#esky)"/>
+  <!-- Cobblestone street -->
+  <path d="M155 245 L325 245 L455 360 L25 360 Z" fill="#E3D3C3"/>
+  <g stroke="#C7B29F" stroke-width="1.2" opacity="0.65">
+    <path d="M140 270 Q240 264 340 270"/>
+    <path d="M110 298 Q240 290 370 298"/>
+    <path d="M75 328 Q240 318 405 328"/>
+  </g>
+  <!-- Left Townhouse -->
+  <path d="M0 32 L175 95 L175 268 L0 340 Z" fill="#FCF8F3" stroke="#D7BEA2" stroke-width="1.5"/>
+  <!-- Right Townhouse -->
+  <path d="M480 42 L305 102 L305 268 L480 340 Z" fill="#F5E8DC" stroke="#D7BEA2" stroke-width="1.5"/>
+  <!-- Distant arch building -->
+  <rect x="175" y="135" width="130" height="112" fill="#EEDAD3" stroke="#D7BEA2" stroke-width="1.2"/>
+  <path d="M218 247 L218 192 C218 176 262 176 262 192 L262 247 Z" fill="#D7BEA2" opacity="0.55"/>
+  <!-- Left café awning -->
+  <path d="M52 196 L154 210 L138 232 L32 220 Z" fill="#C58D91"/>
+  <path d="M76 200 L60 223 M102 203 L86 226 M128 207 L112 229" stroke="#FCF8F3" stroke-width="4" opacity="0.8"/>
+  <!-- Left arched windows & flower boxes -->
+  <path d="M60 140 C60 120 96 124 96 146 L96 178 L60 172 Z" fill="#DFC7B4" stroke="#7B615C" stroke-width="1.2"/>
+  <rect x="54" y="170" width="48" height="12" rx="2" fill="#8C6D65"/>
+  <circle cx="64" cy="168" r="5" fill="#EBCBC6"/>
+  <circle cx="76" cy="166" r="5.5" fill="#C58D91"/>
+  <circle cx="88" cy="169" r="5" fill="#A7A78E"/>
+  <!-- Right windows & flower boxes -->
+  <path d="M362 150 C362 130 404 126 404 148 L404 182 L362 186 Z" fill="#DFC7B4" stroke="#7B615C" stroke-width="1.2"/>
+  <rect x="356" y="182" width="54" height="12" rx="2" fill="#8C6D65"/>
+  <circle cx="368" cy="179" r="5" fill="#A7A78E"/>
+  <circle cx="382" cy="177" r="6" fill="#EBCBC6"/>
+  <circle cx="396" cy="179" r="5" fill="#C58D91"/>
+  <!-- Vintage street lantern -->
+  <line x1="316" y1="268" x2="316" y2="146" stroke="#59433F" stroke-width="2.5"/>
+  <circle cx="316" cy="140" r="10" fill="#FFF3D6" stroke="#59433F" stroke-width="1.5"/>
+</svg>

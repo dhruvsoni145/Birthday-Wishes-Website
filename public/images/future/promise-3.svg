@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" fill="#F7EFE7"/>
+  <!-- Open cream keepsake stationery -->
+  <rect x="86" y="64" width="308" height="232" rx="14" fill="#FCF8F3" stroke="#D7BEA2" stroke-width="1.6"/>
+  <rect x="102" y="80" width="276" height="200" rx="8" fill="none" stroke="#EBCBC6" stroke-width="1"/>
+  <!-- Intertwined champagne bands -->
+  <circle cx="216" cy="176" r="38" stroke="#D7BEA2" stroke-width="6"/>
+  <circle cx="264" cy="176" r="38" stroke="#C58D91" stroke-width="6" opacity="0.88"/>
+  <!-- Subtle heart center above -->
+  <path d="M240 128 C240 128 228 119 228 111 C228 106 232 103 236 103 C238 103 240 105 240 107 C240 105 242 103 244 103 C248 103 252 106 252 111 C252 119 240 128 240 128 Z" fill="#C58D91"/>
+  <!-- Delicate dried petals -->
+  <ellipse cx="144" cy="240" rx="12" ry="7" transform="rotate(-22 144 240)" fill="#EBCBC6"/>
+  <ellipse cx="342" cy="116" rx="10" ry="6" transform="rotate(30 342 116)" fill="#A7A78E" opacity="0.65"/>
+  <path d="M168 246 H312" stroke="#D7BEA2" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+</svg>

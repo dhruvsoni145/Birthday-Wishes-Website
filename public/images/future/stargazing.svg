@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#766376"/>
+      <stop offset="55%" stop-color="#A88D9C"/>
+      <stop offset="100%" stop-color="#E7C9C3"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F1C99B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#night)"/>
+  <!-- Crescent moon -->
+  <path d="M378 62 A24 24 0 1 0 404 94 A19 19 0 1 1 378 62 Z" fill="#FCF8F3" opacity="0.92"/>
+  <!-- Constellations & stars -->
+  <g stroke="#FCF8F3" stroke-width="0.9" stroke-opacity="0.45">
+    <polyline points="72,66 118,52 152,82 198,64" fill="none"/>
+    <polyline points="242,48 278,76 312,56" fill="none"/>
+  </g>
+  <g fill="#FFF9EE">
+    <circle cx="72" cy="66" r="2.4"/><circle cx="118" cy="52" r="2"/><circle cx="152" cy="82" r="2.6"/>
+    <circle cx="198" cy="64" r="1.8"/><circle cx="242" cy="48" r="2.2"/><circle cx="278" cy="76" r="2.5"/>
+    <circle cx="312" cy="56" r="2"/><circle cx="54" cy="128" r="1.5"/><circle cx="136" cy="144" r="1.4"/>
+    <circle cx="220" cy="118" r="1.6"/><circle cx="344" cy="122" r="1.5"/><circle cx="428" cy="114" r="1.8"/>
+  </g>
+  <!-- Meadow hills -->
+  <path d="M0 245 Q150 210 290 245 T480 232 L480 360 L0 360 Z" fill="#6E705D"/>
+  <path d="M0 278 Q180 248 360 278 T480 268 L480 360 L0 360 Z" fill="#595B4A"/>
+  <!-- Picnic blanket -->
+  <path d="M136 286 L344 286 L388 344 L92 344 Z" fill="#F2E4D8" stroke="#D7BEA2" stroke-width="1.5"/>
+  <path d="M150 308 L330 308 M122 326 L358 326" stroke="#EBCBC6" stroke-width="3" opacity="0.65"/>
+  <!-- Glowing lantern -->
+  <circle cx="240" cy="278" r="46" fill="url(#lanternGlow)"/>
+  <rect x="228" y="264" width="24" height="30" rx="4" fill="#FFF2CD" stroke="#59433F" stroke-width="1.6"/>
+  <path d="M232 264 Q240 250 248 264" stroke="#59433F" stroke-width="1.5" fill="none"/>
+</svg>

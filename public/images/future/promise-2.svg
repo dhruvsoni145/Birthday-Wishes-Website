@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" fill="#F6EDE4"/>
+  <!-- Soft floral bouquet & wax-sealed envelope -->
+  <circle cx="182" cy="146" r="68" fill="#EBCBC6" opacity="0.35"/>
+  <!-- Stems -->
+  <path d="M168 274 L182 146 M192 276 L216 154 M156 272 L144 164" stroke="#8C9076" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Eucalyptus leaves -->
+  <circle cx="142" cy="160" r="14" fill="#A7A78E" opacity="0.68"/>
+  <circle cx="136" cy="186" r="11" fill="#A7A78E" opacity="0.55"/>
+  <circle cx="224" cy="176" r="13" fill="#A7A78E" opacity="0.62"/>
+  <!-- Blush peonies -->
+  <circle cx="182" cy="140" r="28" fill="#F2D4D0" stroke="#C58D91" stroke-width="1.4"/>
+  <circle cx="182" cy="140" r="16" fill="#E3B3B0"/>
+  <circle cx="218" cy="152" r="22" fill="#EBCBC6" stroke="#C58D91" stroke-width="1.3"/>
+  <circle cx="152" cy="176" r="19" fill="#F7E3DF" stroke="#C58D91" stroke-width="1.2"/>
+  <!-- Cream celebratory card with wax seal -->
+  <rect x="234" y="182" width="166" height="114" rx="10" fill="#FCF8F3" stroke="#D7BEA2" stroke-width="1.5" transform="rotate(5 317 239)"/>
+  <path d="M236 184 L318 242 L398 196" stroke="#D7BEA2" stroke-width="1.3" fill="none"/>
+  <circle cx="316" cy="242" r="15" fill="#C58D91"/>
+  <circle cx="316" cy="242" r="11" fill="none" stroke="#FCF8F3" stroke-width="1" stroke-opacity="0.6"/>
+  <!-- Golden champagne sparkles -->
+  <g fill="#D7BEA2">
+    <circle cx="322" cy="108" r="3.5"/><circle cx="356" cy="134" r="2.5"/>
+    <circle cx="294" cy="132" r="2.8"/><circle cx="106" cy="120" r="3"/>
+  </g>
+</svg>
