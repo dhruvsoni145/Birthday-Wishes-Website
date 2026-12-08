@@ -99,9 +99,11 @@ export default function JourneyPage() {
                         {milestone.title}
                       </h2>
 
-                      <p className="mt-3 text-sm sm:text-[15px] text-cocoa-soft leading-relaxed">
-                        {milestone.description}
-                      </p>
+                      <div className="mt-3 space-y-2.5 text-sm sm:text-[15px] text-cocoa-soft leading-relaxed">
+                        {milestone.description.split("\n\n").map((para, pIdx) => (
+                          <p key={pIdx}>{para}</p>
+                        ))}
+                      </div>
 
                       {milestone.note && (
                         <p className="mt-4 font-script text-xl text-dusty-rose">

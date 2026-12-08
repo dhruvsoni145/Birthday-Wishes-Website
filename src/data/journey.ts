@@ -7,8 +7,8 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
     title: "The Day We First Met",
     dateLabel: "[Add actual date · e.g. Month Year]",
     description:
-      "Out of every ordinary day I've ever lived, that was the one that quietly rewrote everything. I didn't know then that the person sitting right beside me would become my calm, my biggest smile, and the warmest part of my life—yet something about you felt unforgettable from the very first hello.",
-    note: "Some people walk into your life so gently that you don't realize—until later—that everything before them was only waiting for them to arrive. ♡",
+      "I still remember the first day we met at school in 11th grade. I was in Commerce, and you were in Science, but somehow, our paths crossed and created memories I'll never forget.\n\nI still remember our school lobby, all the fun and mischief we shared, our late-night conversations, and those days when we would secretly stare at each other.\n\nAnd I can never forget the moment when we talked about taking admission to the same college and how happy you were about it. Seeing that happiness on your face meant more to me than you probably know.",
+    note: "Every little moment, every laugh, every conversation, and every memory is still close to my heart. I may not have realized it back then, but those ordinary school days were slowly becoming the most beautiful chapter of my life. ♡",
     photo: {
       src: "/images/journey/01-first-met.jpg",
       alt: "The day we first met",
@@ -20,14 +20,14 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
   {
     id: "first-conversation",
     stepNumber: "02",
-    title: "Our First Conversation",
+    title: "Our College Days",
     dateLabel: "[Add actual date · e.g. Month Year]",
     description:
-      "What began as a few easy words turned into the kind of conversation where the whole world fades into the background. Looking at you while we talked, it felt like I could breathe easier—as if my heart had finally found someone who truly listened and understood.",
-    note: "It's a rare kind of magic when talking to someone feels less like filling silence, and more like coming home. ♡",
+      "Our college days will always have a special place in my heart. I still remember those starting days of college, our little staring moments, our endless fun, and the beautiful friendship we built along the way.\n\nI remember your tiffin, your special nature, and how talented you are at everything. Whether it was your writing, your intelligence, or the way you handled everything, you always had something special about you.\n\nAnd how can I ever forget our bunked classes? Those little adventures, the laughter, the fun, and all the crazy moments we shared made our college life so memorable.\n\nMaybe those days seemed ordinary at the time, but today, when I look back, I realize how precious every single moment was. If I could go back in time, I would happily relive every one of those college days with you.",
+    note: "Because it was never just about college; it was about us and the memories we created together. ♡",
     photo: {
       src: "/images/journey/02-first-conversation.jpg",
-      alt: "Our first conversation",
+      alt: "Our college days",
       slotLabel: "Milestone 02 · public/images/journey/02-first-conversation.jpg",
       aspectRatio: "portrait",
       objectPosition: "50% 25%",

@@ -1,11 +1,9 @@
 {
-  "/forever/page": "app/forever/page.js",
   "/future/page": "app/future/page.js",
   "/journey/page": "app/journey/page.js",
   "/letter/page": "app/letter/page.js",
   "/memories/page": "app/memories/page.js",
   "/movie/page": "app/movie/page.js",
   "/page": "app/page.js",
-  "/reasons/page": "app/reasons/page.js",
   "/surprises/page": "app/surprises/page.js"
 }

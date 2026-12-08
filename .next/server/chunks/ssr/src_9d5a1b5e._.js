@@ -12,8 +12,8 @@ const JOURNEY_MILESTONES = [
         stepNumber: "01",
         title: "The Day We First Met",
         dateLabel: "[Add actual date · e.g. Month Year]",
-        description: "Out of every ordinary day I've ever lived, that was the one that quietly rewrote everything. I didn't know then that the person sitting right beside me would become my calm, my biggest smile, and the warmest part of my life—yet something about you felt unforgettable from the very first hello.",
-        note: "Some people walk into your life so gently that you don't realize—until later—that everything before them was only waiting for them to arrive. ♡",
+        description: "I still remember the first day we met at school in 11th grade. I was in Commerce, and you were in Science, but somehow, our paths crossed and created memories I'll never forget.\n\nI still remember our school lobby, all the fun and mischief we shared, our late-night conversations, and those days when we would secretly stare at each other.\n\nAnd I can never forget the moment when we talked about taking admission to the same college and how happy you were about it. Seeing that happiness on your face meant more to me than you probably know.",
+        note: "Every little moment, every laugh, every conversation, and every memory is still close to my heart. I may not have realized it back then, but those ordinary school days were slowly becoming the most beautiful chapter of my life. ♡",
         photo: {
             src: "/images/journey/01-first-met.jpg",
             alt: "The day we first met",
@@ -25,13 +25,13 @@ const JOURNEY_MILESTONES = [
     {
         id: "first-conversation",
         stepNumber: "02",
-        title: "Our First Conversation",
+        title: "Our College Days",
         dateLabel: "[Add actual date · e.g. Month Year]",
-        description: "What began as a few easy words turned into the kind of conversation where the whole world fades into the background. Looking at you while we talked, it felt like I could breathe easier—as if my heart had finally found someone who truly listened and understood.",
-        note: "It's a rare kind of magic when talking to someone feels less like filling silence, and more like coming home. ♡",
+        description: "Our college days will always have a special place in my heart. I still remember those starting days of college, our little staring moments, our endless fun, and the beautiful friendship we built along the way.\n\nI remember your tiffin, your special nature, and how talented you are at everything. Whether it was your writing, your intelligence, or the way you handled everything, you always had something special about you.\n\nAnd how can I ever forget our bunked classes? Those little adventures, the laughter, the fun, and all the crazy moments we shared made our college life so memorable.\n\nMaybe those days seemed ordinary at the time, but today, when I look back, I realize how precious every single moment was. If I could go back in time, I would happily relive every one of those college days with you.",
+        note: "Because it was never just about college; it was about us and the memories we created together. ♡",
         photo: {
             src: "/images/journey/02-first-conversation.jpg",
-            alt: "Our first conversation",
+            alt: "Our college days",
             slotLabel: "Milestone 02 · public/images/journey/02-first-conversation.jpg",
             aspectRatio: "portrait",
             objectPosition: "50% 25%"
@@ -485,9 +485,15 @@ function JourneyPage() {
                                                         lineNumber: 98,
                                                         columnNumber: 23
                                                     }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "mt-3 text-sm sm:text-[15px] text-cocoa-soft leading-relaxed",
-                                                        children: milestone.description
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "mt-3 space-y-2.5 text-sm sm:text-[15px] text-cocoa-soft leading-relaxed",
+                                                        children: milestone.description.split("\n\n").map((para, pIdx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                children: para
+                                                            }, pIdx, false, {
+                                                                fileName: "[project]/src/app/journey/page.tsx",
+                                                                lineNumber: 104,
+                                                                columnNumber: 27
+                                                            }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/journey/page.tsx",
                                                         lineNumber: 102,
@@ -498,7 +504,7 @@ function JourneyPage() {
                                                         children: milestone.note
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/journey/page.tsx",
-                                                        lineNumber: 107,
+                                                        lineNumber: 109,
                                                         columnNumber: 25
                                                     }, this)
                                                 ]
@@ -528,17 +534,17 @@ function JourneyPage() {
                                                     className: "rounded-xl"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/journey/page.tsx",
-                                                    lineNumber: 125,
+                                                    lineNumber: 127,
                                                     columnNumber: 23
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/journey/page.tsx",
-                                                lineNumber: 120,
+                                                lineNumber: 122,
                                                 columnNumber: 21
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/journey/page.tsx",
-                                            lineNumber: 115,
+                                            lineNumber: 117,
                                             columnNumber: 19
                                         }, this)
                                     ]
@@ -569,25 +575,25 @@ function JourneyPage() {
                                 children: "Next: 100 Reasons Why I Love You"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/journey/page.tsx",
-                                lineNumber: 140,
+                                lineNumber: 142,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                                 className: "w-4 h-4"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/journey/page.tsx",
-                                lineNumber: 141,
+                                lineNumber: 143,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/journey/page.tsx",
-                        lineNumber: 136,
+                        lineNumber: 138,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/journey/page.tsx",
-                    lineNumber: 135,
+                    lineNumber: 137,
                     columnNumber: 9
                 }, this)
             ]

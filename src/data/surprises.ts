@@ -58,31 +58,3 @@ export const OPEN_WHEN_LETTERS: OpenWhenLetter[] = [
     accent: "champagne",
   },
 ];
-
-export const SCRATCH_SURPRISE = {
-  eyebrow: "Scratch gently to reveal",
-  hiddenTitle: "One Extra Birthday Wish ♡",
-  hiddenMessage:
-    "May this year bring you softer mornings, unforgettable trips, dreams coming true effortlessly, and a thousand reasons to smile—with me cheering right beside you for every single one.",
-  secretPhoto: {
-    // src: "/images/surprises/secret-photo.jpg",
-    alt: "Secret birthday keepsake photograph",
-    slotLabel: "Secret Photo · public/images/surprises/secret-photo.jpg",
-    aspectRatio: "landscape" as const,
-  },
-  secretPhotoCaption: "A secret keepsake saved just for 09 December ♡",
-};
-
-export const RANDOM_LOVE_NOTES: string[] = [
-  "You make ordinary Tuesdays feel like my favourite day of the week.",
-  "Reminder: you are loved for who you are, not just what you do.",
-  "My favourite notification will always be your name on my screen.",
-  "If I had to choose all over again, I'd still find my way right back to you.",
-  "Your laugh could outshine an entire room full of fireworks.",
-  "Thank you for making life softer, warmer, and infinitely funnier.",
-  "Even on your busiest days, you're still my favourite thought.",
-  "09 December will always be a holiday in my heart because of you ♡",
-  "Somewhere between our first conversation and today, you became home.",
-  "Every love song suddenly made sense once I met you.",
-];
-

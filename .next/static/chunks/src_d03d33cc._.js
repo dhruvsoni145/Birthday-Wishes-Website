@@ -16,7 +16,7 @@ const BIRTHDAY_LETTER = {
         "On your birthday, my only wish for you is that you always see yourself the way I see you: kind, radiant, resilient, and deserving of every good thing this life has to offer. No matter what chapters lie ahead of us, please remember you will always have me in your corner—cheering loudest for your dreams, holding you through the hard days, and falling in love with you all over again every single year."
     ],
     closingLine: "Happy Birthday, my favourite person in the whole world. Always yours,",
-    signature: "Your Person ♡",
+    signature: "Jay Soni ♡",
     postscript: "P.S. Whenever you're done reading, wander through our memories, 100 reasons, little surprises, and our movie—every single page holds a piece of my heart for you.",
     photo: {
         src: "/images/letter-photo.jpg",

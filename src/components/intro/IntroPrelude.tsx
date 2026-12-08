@@ -187,6 +187,21 @@ export function IntroPrelude({ onBegin }: IntroPreludeProps) {
               />
             </p>
           </div>
+
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{
+              duration: 0.55,
+              delay: p3Start + PARAGRAPH_3.length * 0.068 + 0.15,
+              ease: EDITORIAL_EASE,
+            }}
+            className="mt-5 pt-4 border-t border-champagne/40"
+          >
+            <p className="text-[11px] sm:text-xs uppercase tracking-[0.26em] text-cocoa-soft font-medium">
+              BIRTHDAY - 09 DECEMBER 2026
+            </p>
+          </motion.div>
         </motion.div>
 
         {/* Bottom CTA Button */}
